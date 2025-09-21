@@ -1,0 +1,167 @@
+{
+  "project_name": "crewai_example.py",
+  "project_version": "1.0.0",
+  "framework": "crewai",
+  "tools": [
+    {
+      "name": "research_agent",
+      "description": "Research agent that conducts research on a given topic.\n    \n    Args:\n        topic: The topic to research\n        depth: Research depth (basic, intermediate, advanced)\n        \n    Returns:\n        Dictionary containing research results",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "str",
+            "description": "Parameter: topic"
+          },
+          "depth": {
+            "type": "str",
+            "description": "Parameter: depth"
+          }
+        },
+        "required": [
+          "topic"
+        ]
+      },
+      "output_schema": {
+        "type": "any",
+        "description": "Return value of type any"
+      },
+      "source_file": "examples/crewai_example.py",
+      "source_function": "research_agent",
+      "framework": "crewai",
+      "tags": [],
+      "version": "1.0.0",
+      "author": null,
+      "pii_handling": null
+    },
+    {
+      "name": "analysis_agent",
+      "description": "Analysis agent that analyzes provided data.\n    \n    Args:\n        data: The data to analyze\n        analysis_type: Type of analysis to perform\n        \n    Returns:\n        Dictionary containing analysis results",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "any",
+            "description": "Parameter: data"
+          },
+          "analysis_type": {
+            "type": "str",
+            "description": "Parameter: analysis_type"
+          }
+        },
+        "required": [
+          "data"
+        ]
+      },
+      "output_schema": {
+        "type": "any",
+        "description": "Return value of type any"
+      },
+      "source_file": "examples/crewai_example.py",
+      "source_function": "analysis_agent",
+      "framework": "crewai",
+      "tags": [],
+      "version": "1.0.0",
+      "author": null,
+      "pii_handling": null
+    },
+    {
+      "name": "writing_agent",
+      "description": "Writing agent that creates content based on research and analysis.\n    \n    Args:\n        content_brief: Brief containing research and analysis data\n        style: Writing style (professional, casual, technical)\n        \n    Returns:\n        Dictionary containing written content",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "content_brief": {
+            "type": "any",
+            "description": "Parameter: content_brief"
+          },
+          "style": {
+            "type": "str",
+            "description": "Parameter: style"
+          }
+        },
+        "required": [
+          "content_brief"
+        ]
+      },
+      "output_schema": {
+        "type": "any",
+        "description": "Return value of type any"
+      },
+      "source_file": "examples/crewai_example.py",
+      "source_function": "writing_agent",
+      "framework": "crewai",
+      "tags": [],
+      "version": "1.0.0",
+      "author": null,
+      "pii_handling": null
+    },
+    {
+      "name": "research_task",
+      "description": "Research task that coordinates research activities.\n    \n    Args:\n        topic: The topic to research\n        requirements: Research requirements\n        \n    Returns:\n        Dictionary containing research task results",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "str",
+            "description": "Parameter: topic"
+          },
+          "requirements": {
+            "type": "any",
+            "description": "Parameter: requirements"
+          }
+        },
+        "required": [
+          "topic",
+          "requirements"
+        ]
+      },
+      "output_schema": {
+        "type": "any",
+        "description": "Return value of type any"
+      },
+      "source_file": "examples/crewai_example.py",
+      "source_function": "research_task",
+      "framework": "crewai",
+      "tags": [],
+      "version": "1.0.0",
+      "author": null,
+      "pii_handling": null
+    },
+    {
+      "name": "content_creation_task",
+      "description": "Content creation task that produces written content.\n    \n    Args:\n        research_data: Research data to base content on\n        content_requirements: Requirements for the content\n        \n    Returns:\n        Dictionary containing content creation results",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "research_data": {
+            "type": "any",
+            "description": "Parameter: research_data"
+          },
+          "content_requirements": {
+            "type": "any",
+            "description": "Parameter: content_requirements"
+          }
+        },
+        "required": [
+          "research_data",
+          "content_requirements"
+        ]
+      },
+      "output_schema": {
+        "type": "any",
+        "description": "Return value of type any"
+      },
+      "source_file": "examples/crewai_example.py",
+      "source_function": "content_creation_task",
+      "framework": "crewai",
+      "tags": [],
+      "version": "1.0.0",
+      "author": null,
+      "pii_handling": null
+    }
+  ],
+  "generated_at": "2025-09-13T08:17:12.578414",
+  "mcpify_version": "0.1.0",
+  "total_tools": 5
+}

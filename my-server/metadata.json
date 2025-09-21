@@ -1,0 +1,139 @@
+{
+  "project_name": "langgraph_example.py",
+  "project_version": "1.0.0",
+  "framework": "langgraph",
+  "tools": [
+    {
+      "name": "search_web",
+      "description": "Search the web for information about a given query.\n    \n    Args:\n        query: The search query\n        max_results: Maximum number of results to return\n        \n    Returns:\n        Dictionary containing search results",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "str",
+            "description": "Parameter: query"
+          },
+          "max_results": {
+            "type": "int",
+            "description": "Parameter: max_results"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      },
+      "output_schema": {
+        "type": "any",
+        "description": "Return value of type any"
+      },
+      "source_file": "examples/langgraph_example.py",
+      "source_function": "search_web",
+      "framework": "langgraph",
+      "tags": [],
+      "version": "1.0.0",
+      "author": null,
+      "pii_handling": null
+    },
+    {
+      "name": "analyze_text",
+      "description": "Analyze text for sentiment and extract key topics.\n    \n    Args:\n        text: The text to analyze\n        language: Language code for analysis\n        \n    Returns:\n        Dictionary containing analysis results",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "str",
+            "description": "Parameter: text"
+          },
+          "language": {
+            "type": "str",
+            "description": "Parameter: language"
+          }
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "output_schema": {
+        "type": "any",
+        "description": "Return value of type any"
+      },
+      "source_file": "examples/langgraph_example.py",
+      "source_function": "analyze_text",
+      "framework": "langgraph",
+      "tags": [],
+      "version": "1.0.0",
+      "author": null,
+      "pii_handling": null
+    },
+    {
+      "name": "generate_summary",
+      "description": "Generate a concise summary of the given text.\n    \n    Args:\n        text: The text to summarize\n        max_length: Maximum length of the summary\n        \n    Returns:\n        Summary string",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "str",
+            "description": "Parameter: text"
+          },
+          "max_length": {
+            "type": "int",
+            "description": "Parameter: max_length"
+          }
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "output_schema": {
+        "type": "str",
+        "description": "Return value of type str"
+      },
+      "source_file": "examples/langgraph_example.py",
+      "source_function": "generate_summary",
+      "framework": "langgraph",
+      "tags": [],
+      "version": "1.0.0",
+      "author": null,
+      "pii_handling": null
+    },
+    {
+      "name": "translate_text",
+      "description": "Translate text from one language to another.\n    \n    Args:\n        text: The text to translate\n        target_language: Target language code\n        source_language: Source language code (auto-detect if not specified)\n        \n    Returns:\n        Dictionary containing translation results",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "str",
+            "description": "Parameter: text"
+          },
+          "target_language": {
+            "type": "str",
+            "description": "Parameter: target_language"
+          },
+          "source_language": {
+            "type": "str",
+            "description": "Parameter: source_language"
+          }
+        },
+        "required": [
+          "text",
+          "target_language"
+        ]
+      },
+      "output_schema": {
+        "type": "any",
+        "description": "Return value of type any"
+      },
+      "source_file": "examples/langgraph_example.py",
+      "source_function": "translate_text",
+      "framework": "langgraph",
+      "tags": [],
+      "version": "1.0.0",
+      "author": null,
+      "pii_handling": null
+    }
+  ],
+  "generated_at": "2025-09-21T21:32:29.583219",
+  "mcpify_version": "0.1.0",
+  "total_tools": 4
+}

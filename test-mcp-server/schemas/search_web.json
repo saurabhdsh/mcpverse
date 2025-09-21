@@ -1,0 +1,31 @@
+{
+  "name": "search_web",
+  "description": "Search the web for information about a given query.\n    \n    Args:\n        query: The search query\n        max_results: Maximum number of results to return\n        \n    Returns:\n        Dictionary containing search results",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "str",
+        "description": "Parameter: query"
+      },
+      "max_results": {
+        "type": "int",
+        "description": "Parameter: max_results"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  },
+  "output_schema": {
+    "type": "any",
+    "description": "Return value of type any"
+  },
+  "metadata": {
+    "framework": "langgraph",
+    "version": "1.0.0",
+    "author": null,
+    "tags": [],
+    "pii_handling": null
+  }
+}

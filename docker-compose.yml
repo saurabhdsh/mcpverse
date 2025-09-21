@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  mcpify-registry:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.registry
+    ports:
+      - "8000:8000"
+    environment:
+      - MCPIFY_ENV=development
+      - MCPIFY_LOG_LEVEL=INFO
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  mcpify-cli:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.cli
+    volumes:
+      - .:/workspace
+      - ./data:/app/data
+    working_dir: /workspace
+    command: ["mcpify", "--help"]
+    depends_on:
+      - mcpify-registry
+
+networks:
+  default:
+    name: mcpify-network

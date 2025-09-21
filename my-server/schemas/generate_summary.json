@@ -1,0 +1,31 @@
+{
+  "name": "generate_summary",
+  "description": "Generate a concise summary of the given text.\n    \n    Args:\n        text: The text to summarize\n        max_length: Maximum length of the summary\n        \n    Returns:\n        Summary string",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "text": {
+        "type": "str",
+        "description": "Parameter: text"
+      },
+      "max_length": {
+        "type": "int",
+        "description": "Parameter: max_length"
+      }
+    },
+    "required": [
+      "text"
+    ]
+  },
+  "output_schema": {
+    "type": "str",
+    "description": "Return value of type str"
+  },
+  "metadata": {
+    "framework": "langgraph",
+    "version": "1.0.0",
+    "author": null,
+    "tags": [],
+    "pii_handling": null
+  }
+}

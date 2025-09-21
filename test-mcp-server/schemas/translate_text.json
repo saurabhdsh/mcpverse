@@ -1,0 +1,36 @@
+{
+  "name": "translate_text",
+  "description": "Translate text from one language to another.\n    \n    Args:\n        text: The text to translate\n        target_language: Target language code\n        source_language: Source language code (auto-detect if not specified)\n        \n    Returns:\n        Dictionary containing translation results",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "text": {
+        "type": "str",
+        "description": "Parameter: text"
+      },
+      "target_language": {
+        "type": "str",
+        "description": "Parameter: target_language"
+      },
+      "source_language": {
+        "type": "str",
+        "description": "Parameter: source_language"
+      }
+    },
+    "required": [
+      "text",
+      "target_language"
+    ]
+  },
+  "output_schema": {
+    "type": "any",
+    "description": "Return value of type any"
+  },
+  "metadata": {
+    "framework": "langgraph",
+    "version": "1.0.0",
+    "author": null,
+    "tags": [],
+    "pii_handling": null
+  }
+}

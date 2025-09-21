@@ -1,0 +1,32 @@
+{
+  "name": "content_creation_task",
+  "description": "Content creation task that produces written content.\n    \n    Args:\n        research_data: Research data to base content on\n        content_requirements: Requirements for the content\n        \n    Returns:\n        Dictionary containing content creation results",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "research_data": {
+        "type": "any",
+        "description": "Parameter: research_data"
+      },
+      "content_requirements": {
+        "type": "any",
+        "description": "Parameter: content_requirements"
+      }
+    },
+    "required": [
+      "research_data",
+      "content_requirements"
+    ]
+  },
+  "output_schema": {
+    "type": "any",
+    "description": "Return value of type any"
+  },
+  "metadata": {
+    "framework": "crewai",
+    "version": "1.0.0",
+    "author": null,
+    "tags": [],
+    "pii_handling": null
+  }
+}

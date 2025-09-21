@@ -1,0 +1,31 @@
+{
+  "name": "analyze_text",
+  "description": "Analyze text for sentiment and extract key topics.\n    \n    Args:\n        text: The text to analyze\n        language: Language code for analysis\n        \n    Returns:\n        Dictionary containing analysis results",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "text": {
+        "type": "str",
+        "description": "Parameter: text"
+      },
+      "language": {
+        "type": "str",
+        "description": "Parameter: language"
+      }
+    },
+    "required": [
+      "text"
+    ]
+  },
+  "output_schema": {
+    "type": "any",
+    "description": "Return value of type any"
+  },
+  "metadata": {
+    "framework": "langgraph",
+    "version": "1.0.0",
+    "author": null,
+    "tags": [],
+    "pii_handling": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "research_agent",
+  "description": "Research agent that conducts research on a given topic.\n    \n    Args:\n        topic: The topic to research\n        depth: Research depth (basic, intermediate, advanced)\n        \n    Returns:\n        Dictionary containing research results",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "topic": {
+        "type": "str",
+        "description": "Parameter: topic"
+      },
+      "depth": {
+        "type": "str",
+        "description": "Parameter: depth"
+      }
+    },
+    "required": [
+      "topic"
+    ]
+  },
+  "output_schema": {
+    "type": "any",
+    "description": "Return value of type any"
+  },
+  "metadata": {
+    "framework": "crewai",
+    "version": "1.0.0",
+    "author": null,
+    "tags": [],
+    "pii_handling": null
+  }
+}

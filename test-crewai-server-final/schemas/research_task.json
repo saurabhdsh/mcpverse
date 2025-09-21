@@ -1,0 +1,32 @@
+{
+  "name": "research_task",
+  "description": "Research task that coordinates research activities.\n    \n    Args:\n        topic: The topic to research\n        requirements: Research requirements\n        \n    Returns:\n        Dictionary containing research task results",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "topic": {
+        "type": "str",
+        "description": "Parameter: topic"
+      },
+      "requirements": {
+        "type": "any",
+        "description": "Parameter: requirements"
+      }
+    },
+    "required": [
+      "topic",
+      "requirements"
+    ]
+  },
+  "output_schema": {
+    "type": "any",
+    "description": "Return value of type any"
+  },
+  "metadata": {
+    "framework": "crewai",
+    "version": "1.0.0",
+    "author": null,
+    "tags": [],
+    "pii_handling": null
+  }
+}

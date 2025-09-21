@@ -1,0 +1,30 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y \
+    curl \
+    gcc \
+    git \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copy requirements and install Python dependencies
+COPY pyproject.toml poetry.lock* ./
+RUN pip install poetry && \
+    poetry config virtualenvs.create false && \
+    poetry install --only=main
+
+# Copy application code
+COPY mcpify/ ./mcpify/
+
+# Create non-root user
+RUN useradd -m -u 1000 mcpify && \
+    chown -R mcpify:mcpify /app
+USER mcpify
+
+# Set up workspace
+WORKDIR /workspace
+
+# Entry point
+ENTRYPOINT ["python", "-m", "mcpify.cli.app"]

@@ -1,0 +1,31 @@
+{
+  "name": "writing_agent",
+  "description": "Writing agent that creates content based on research and analysis.\n    \n    Args:\n        content_brief: Brief containing research and analysis data\n        style: Writing style (professional, casual, technical)\n        \n    Returns:\n        Dictionary containing written content",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "content_brief": {
+        "type": "any",
+        "description": "Parameter: content_brief"
+      },
+      "style": {
+        "type": "str",
+        "description": "Parameter: style"
+      }
+    },
+    "required": [
+      "content_brief"
+    ]
+  },
+  "output_schema": {
+    "type": "any",
+    "description": "Return value of type any"
+  },
+  "metadata": {
+    "framework": "crewai",
+    "version": "1.0.0",
+    "author": null,
+    "tags": [],
+    "pii_handling": null
+  }
+}
