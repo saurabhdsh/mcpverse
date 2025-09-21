@@ -20,7 +20,7 @@ from pathlib import Path
 try:
     from mcp import ClientSession, StdioServerParameters
     from mcp.server import Server
-    from mcp.server.models import InitializationOptions
+    from mcp.server.models import InitializationOptions, NotificationOptions
     from mcp.server.stdio import stdio_server
     from mcp.types import (
         CallToolRequest,
@@ -333,7 +333,7 @@ async def main():
                 server_name="my-server",
                 server_version="1.0.0",
                 capabilities=server.get_capabilities(
-                    notification_options=None,
+                    notification_options=NotificationOptions(),
                     experimental_capabilities={}
                 )
             )
@@ -345,6 +345,11 @@ if __name__ == "__main__":
         asyncio.run(main())
     except KeyboardInterrupt:
         logger.info("Server stopped by user")
+    except ExceptionGroup as eg:
+        logger.error(f"Server error: unhandled errors in a TaskGroup")
+        for i, exc in enumerate(eg.exceptions):
+            logger.error(f"  Sub-exception {i+1}: {exc}")
+        sys.exit(1)
     except Exception as e:
         logger.error(f"Server error: {e}")
         sys.exit(1)
